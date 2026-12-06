@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Công cụ tra cứu tin rao bán bất động sản tại Quảng Trị từ nhiều nguồn trực tuyến.">
+<title>Quảng Trị Land – Tra cứu tin bất động sản</title>
+<style>
+:root{--green:#185744;--green2:#26795b;--mint:#eaf4ee;--ink:#19352d;--muted:#6c7d75;--line:#e1eae4;--bg:#f7faf8;--white:#fff;--amber:#fff3d9}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink)}a{color:inherit}.wrap{max-width:1160px;margin:auto;padding:0 22px}
+.top{background:#123f33;color:#d7e8df;padding:8px 0;font-size:12px}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line)}.head{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:850;letter-spacing:.5px}.logo{width:42px;height:42px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--green);font-size:22px}.brand small{display:block;font-size:9px;color:#829087;letter-spacing:1px;margin-top:3px;font-weight:650}.nav{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:650}.nav a{text-decoration:none;color:#53665d}.nav a:hover{color:var(--green2)}
+.hero{background:linear-gradient(120deg,#eaf4ed,#f7faf8 65%,#e3efe7);padding:54px 0 38px}.eyebrow{font-size:10px;letter-spacing:1.6px;color:#47856a;font-weight:800}.hero h1{font-size:clamp(30px,4.5vw,50px);letter-spacing:-1.7px;line-height:1.12;margin:13px 0;color:#173c30}.hero h1 span{color:#378363}.hero p{max-width:690px;color:#65776e;font-size:14px;line-height:1.75;margin:0 0 24px}
+.searchpanel{background:#fff;border:1px solid #dce8df;border-radius:14px;padding:14px;box-shadow:0 12px 35px #1b47340d}.searchrow{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr auto;gap:9px}.field{min-width:0}.field label{display:block;font-size:10px;color:#75847c;font-weight:700;margin:0 0 6px}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:8px;padding:12px 11px;background:white;color:var(--ink);font:inherit;font-size:12px;outline-color:#6ba486}.btn{border:0;border-radius:8px;background:var(--green);color:#fff;padding:0 18px;font:inherit;font-size:12px;font-weight:750;cursor:pointer;min-height:42px}.btn:hover{background:#236e54}.quick{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:11px;color:#78867e}.chip{border:1px solid #dce8df;border-radius:20px;background:#fff;padding:6px 11px;color:#476656;cursor:pointer;font-size:11px}
+.notice{margin:20px 0 0;background:var(--amber);border:1px solid #f0dfb8;border-radius:9px;padding:11px 13px;font-size:11px;line-height:1.55;color:#765a26}.section{padding:34px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:17px}.sectionhead h2{font-size:23px;letter-spacing:-.5px;margin:7px 0}.muted{font-size:12px;color:var(--muted);line-height:1.6}.count{font-size:11px;color:#6f8077}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:18px}.results{display:grid;gap:11px}.listing{background:#fff;border:1px solid var(--line);border-radius:11px;padding:15px;display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:14px;align-items:center}.thumb{height:82px;border-radius:8px;background:linear-gradient(135deg,#d9e9dd,#c1d8c9);display:grid;place-items:center;font-size:27px;color:#54836a}.listing h3{font-size:14px;margin:0 0 7px;line-height:1.45}.meta{font-size:11px;color:#77867e;display:flex;gap:10px;flex-wrap:wrap}.price{font-size:16px;font-weight:800;color:#23734f;white-space:nowrap;text-align:right}.price small{display:block;font-size:10px;color:#859188;font-weight:500;margin-top:5px}.source{display:inline-flex;align-items:center;gap:5px;font-size:10px;color:#47745d;background:#edf5ef;padding:5px 7px;border-radius:5px;margin-top:8px}.source.facebook{background:#eef3ff;color:#4264a0}.source.website{background:#f1f2f4;color:#58636c}.sidecard{background:#fff;border:1px solid var(--line);border-radius:11px;padding:16px;margin-bottom:12px}.sidecard h3{font-size:14px;margin:0 0 10px}.sidecard p{font-size:11px;color:#738078;line-height:1.6}.sourcebtn{display:flex;width:100%;justify-content:space-between;gap:8px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:7px;padding:10px;margin:7px 0;font-size:11px;color:#425b4e;cursor:pointer}.sourcebtn:hover{border-color:#8eb8a0;background:#f7fbf8}
+.empty{background:white;border:1px dashed #cbd9cf;border-radius:10px;padding:28px;text-align:center;color:#718078;font-size:13px}.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.how article{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}.how b{font-size:12px}.how p{font-size:11px;color:#75837b;line-height:1.6;margin-bottom:0}
+footer{margin-top:28px;background:#153f34;color:#dce9e1;padding:26px 0}footer p{font-size:11px;color:#bdd0c4;line-height:1.6}.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footrow small{font-size:10px;color:#a9c0b3}
+.modalback{position:fixed;inset:0;background:#102b23a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modalback.show{display:flex}.modal{width:min(540px,100%);background:white;border-radius:14px;padding:21px}.modalhead{display:flex;justify-content:space-between;align-items:center}.modal h2{font-size:19px;margin:0}.close{border:0;background:#eef4ef;border-radius:7px;padding:7px 10px;cursor:pointer}.modalgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}.modalgrid .wide{grid-column:1/-1}.modal input,.modal select,.modal textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:11px;font:inherit;font-size:12px}.modal label{font-size:11px;font-weight:700;color:#607168;display:block;margin-bottom:6px}.modal .btn{padding:12px 16px}.fine{font-size:10px;color:#839087;line-height:1.5}
+@media(max-width:850px){.searchrow{grid-template-columns:1fr 1fr}.searchrow .field:first-child{grid-column:1/-1}.searchrow .btn{min-height:42px}.layout{grid-template-columns:1fr}.sidebar{display:grid;grid-template-columns:1fr 1fr;gap:10px}.listing{grid-template-columns:78px minmax(0,1fr)}.price{grid-column:2;text-align:left}.thumb{height:75px;grid-row:span 2}.listing .details{grid-column:2}}
+@media(max-width:560px){.wrap{padding:0 15px}.head{height:65px}.nav{gap:10px;font-size:11px}.nav a:nth-child(3){display:none}.brand{font-size:13px}.brand small{font-size:7px}.logo{width:36px;height:36px}.hero{padding:38px 0 28px}.hero p{font-size:12px}.searchrow{grid-template-columns:1fr 1fr}.searchrow .field:first-child{grid-column:1/-1}.searchrow .btn{grid-column:1/-1;padding:12px}.section{padding:25px 0}.sectionhead h2{font-size:20px}.listing{padding:10px;gap:10px}.listing h3{font-size:12px}.meta{font-size:10px}.price{font-size:14px}.thumb{height:70px}.sidebar{grid-template-columns:1fr}.how{grid-template-columns:1fr}.modalgrid{grid-template-columns:1fr}.modalgrid .wide{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>CÔNG CỤ TRA CỨU TIN RAO BẤT ĐỘNG SẢN</span><span>Phạm vi: Đông Hà & toàn tỉnh Quảng Trị</span></div></div>
+<header><div class="wrap head">
+<a class="brand" href="#"><span class="logo">⌖</span><span>QUẢNG TRỊ LAND<small>TÌM KIẾM TIN RAO TỪ NHIỀU NGUỒN</small></span></a>
+<nav class="nav"><a href="#ketqua">Tin rao</a><a href="#nguon">Nguồn tìm kiếm</a><a href="#huongdan">Cách sử dụng</a><a href="#" id="openAdd">+ Thêm liên kết</a></nav>
+</div></header>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">MỘT NƠI TÌM KIẾM · NHIỀU NGUỒN TIN</div>
+<h1>Tìm tin nhà đất <span>Quảng Trị</span><br>nhanh và tập trung hơn.</h1>
+<p>Tìm kiếm, lọc và lưu các liên kết rao bán bất động sản từ website, Facebook và nguồn do bạn tự bổ sung. Mở tin gốc tại nơi đăng để kiểm tra nội dung mới nhất.</p>
+<div class="searchpanel"><div class="searchrow">
+<div class="field"><label>TỪ KHÓA / ĐỊA ĐIỂM</label><input id="q" placeholder="Ví dụ: đất Đông Hà, đất Cam Lộ, nhà mặt tiền..."></div>
+<div class="field"><label>KHU VỰC</label><select id="area"><option value="">Toàn Quảng Trị</option><option>Đông Hà</option><option>Cam Lộ</option><option>Gio Linh</option><option>Triệu Phong</option><option>Hải Lăng</option><option>Vĩnh Linh</option><option>Đakrông</option><option>Hướng Hóa</option><option>Khác</option></select></div>
+<div class="field"><label>LOẠI BẤT ĐỘNG SẢN</label><select id="type"><option value="">Tất cả</option><option>Đất ở</option><option>Nhà riêng</option><option>Đất vườn</option><option>Đất nông nghiệp</option><option>Mặt bằng</option><option>Khác</option></select></div>
+<div class="field"><label>NGUỒN TIN</label><select id="source"><option value="">Tất cả nguồn</option><option value="Facebook">Facebook</option><option value="Website">Website</option><option value="Người dùng">Người dùng thêm</option></select></div>
+<button class="btn" id="searchBtn">Tìm tin</button>
+</div><div class="quick"><span>Tìm nhanh:</span><button class="chip" data-q="đất Đông Hà">Đất Đông Hà</button><button class="chip" data-q="nhà Quảng Trị">Nhà Quảng Trị</button><button class="chip" data-q="đất Cam Lộ">Đất Cam Lộ</button><button class="chip" data-q="mặt tiền">Mặt tiền</button></div></div>
+<div class="notice"><b>Lưu ý về dữ liệu:</b> Bản GitHub Pages là website tĩnh. Ứng dụng không thể tự ý đọc/crawl mọi website hoặc nhóm Facebook. Bản này cho phép tìm trên các nguồn, lưu liên kết do bạn thêm trong trình duyệt và mở tin gốc. Muốn tự động đồng bộ cần API/feed được cấp quyền hoặc một backend riêng.</div>
+</div></section>
+
+<section class="section wrap" id="ketqua"><div class="sectionhead"><div><div class="eyebrow">DANH SÁCH LIÊN KẾT ĐÃ LƯU</div><h2>Tin rao bất động sản</h2><div class="muted">Các dòng ví dụ được đánh dấu minh họa; hãy thêm liên kết tin thật để sử dụng.</div></div><span class="count" id="count"></span></div>
+<div class="layout"><div class="results" id="results"></div>
+<aside class="sidebar" id="nguon">
+<div class="sidecard"><h3>Tìm trực tiếp trên nguồn</h3><p>Mở tìm kiếm theo từ khóa và khu vực trên từng nền tảng.</p>
+<button class="sourcebtn" data-search="google">Google · Website bất động sản <span>↗</span></button>
+<button class="sourcebtn" data-search="facebook">Facebook <span>↗</span></button>
+<button class="sourcebtn" data-search="batdongsan">Batdongsan.com.vn <span>↗</span></button>
+<button class="sourcebtn" data-search="nhatot">Nhà Tốt <span>↗</span></button>
+</div>
+<div class="sidecard"><h3>Thêm liên kết tin rao</h3><p>Dán URL tin đăng công khai. Liên kết được lưu trên trình duyệt hiện tại của bạn.</p><button class="btn" style="width:100%;padding:12px" id="addFromSide">+ Thêm liên kết</button></div>
+<div class="sidecard"><h3>Về công cụ này</h3><p>Quảng Trị Land là công cụ tổng hợp đường dẫn tham khảo, không đại diện cho người bán, không xác nhận pháp lý và không bảo đảm độ chính xác của giá rao.</p></div>
+</aside></div></section>
+
+<section class="section wrap" id="huongdan"><div class="sectionhead"><div><div class="eyebrow">CÁCH HOẠT ĐỘNG</div><h2>Tìm kiếm minh bạch từ nguồn gốc</h2></div></div><div class="how">
+<article><b>1. Tìm trên nhiều nền tảng</b><p>Nhập khu vực hoặc từ khóa rồi mở tìm kiếm tương ứng trên Google, Facebook và website rao bán.</p></article>
+<article><b>2. Lưu đường dẫn quan tâm</b><p>Dán URL tin đăng, ghi chú khu vực, loại bất động sản và giá người đăng công bố.</p></article>
+<article><b>3. Kiểm tra tin gốc</b><p>Mở liên kết gốc để xác minh người đăng, ngày đăng, tình trạng còn bán và thông tin pháp lý.</p></article>
+</div></section>
+<footer><div class="wrap footrow"><div><b>QUẢNG TRỊ LAND</b><p>Công cụ tra cứu tin rao bất động sản Quảng Trị.<br>Không phải sàn giao dịch và không xác nhận thông tin pháp lý.</p></div><small>Website tĩnh · Có thể triển khai trên GitHub Pages</small></div></footer>
+
+<div class="modalback" id="modal"><div class="modal">
+<div class="modalhead"><h2>Thêm liên kết tin rao</h2><button class="close" id="closeModal">Đóng ✕</button></div>
+<div class="modalgrid">
+<div class="wide"><label>ĐƯỜNG DẪN TIN GỐC *</label><input id="url" placeholder="https://..."></div>
+<div class="wide"><label>TIÊU ĐỀ / MÔ TẢ NGẮN *</label><input id="title" placeholder="Ví dụ: Bán đất tại Đông Hà..."></div>
+<div><label>KHU VỰC</label><input id="newArea" placeholder="Đông Hà"></div>
+<div><label>LOẠI BẤT ĐỘNG SẢN</label><select id="newType"><option>Đất ở</option><option>Nhà riêng</option><option>Đất vườn</option><option>Đất nông nghiệp</option><option>Mặt bằng</option><option>Khác</option></select></div>
+<div><label>GIÁ RAO (tùy chọn)</label><input id="newPrice" placeholder="Ví dụ: 1,2 tỷ"></div>
+<div><label>NGUỒN</label><select id="newSource"><option>Người dùng</option><option>Facebook</option><option>Website</option></select></div>
+<div class="wide"><label>GHI CHÚ (tùy chọn)</label><textarea id="newNote" rows="2" placeholder="Thông tin bạn muốn ghi nhớ..."></textarea></div>
+</div>
+<p class="fine">Liên kết chỉ được lưu trong localStorage của trình duyệt hiện tại, chưa đồng bộ với người dùng khác hoặc máy chủ.</p>
+<button class="btn" id="saveLink">Lưu liên kết</button>
+</div></div>
+<script>
+const samples = [
+ {id:"s1",title:"Tin minh họa: Bán đất tại khu vực Đông Hà",area:"Đông Hà",type:"Đất ở",source:"Website",price:"Liên hệ",url:"https://www.google.com/search?q=bat+dongsan+ban+dat+Dong+Ha+Quang+Tri",note:"Dữ liệu mẫu để minh họa giao diện."},
+ {id:"s2",title:"Tin minh họa: Nhà đất tại Cam Lộ",area:"Cam Lộ",type:"Nhà riêng",source:"Facebook",price:"Chưa có dữ liệu",url:"https://www.facebook.com/search/posts/?q=ban%20nha%20dat%20Cam%20Lo%20Quang%20Tri",note:"Đường dẫn tìm kiếm mẫu, không phải tin đăng cụ thể."}
+];
+const storeKey="qtland_user_links_v1";
+let saved=JSON.parse(localStorage.getItem(storeKey)||"[]");
+const $=id=>document.getElementById(id);
+function allItems(){return [...saved,...samples]}
+function render(){
+ const q=$("q").value.trim().toLowerCase(), area=$("area").value, type=$("type").value, source=$("source").value;
+ const data=allItems().filter(x=>(!q||[x.title,x.area,x.type,x.note].join(" ").toLowerCase().includes(q))&&(!area||x.area===area)&&(!type||x.type===type)&&(!source||x.source===source));
+ $("count").textContent=`${data.length} liên kết`;
+ $("results").innerHTML=data.length?data.map(x=>`<article class="listing"><div class="thumb">⌂</div><div class="details"><h3>${escapeHtml(x.title)}</h3><div class="meta"><span>⌖ ${escapeHtml(x.area||"Chưa rõ khu vực")}</span><span>${escapeHtml(x.type||"Chưa phân loại")}</span></div><span class="source ${x.source==="Facebook"?"facebook":x.source==="Website"?"website":""}">${escapeHtml(x.source||"Nguồn khác")}${x.id.startsWith("s")?" · Minh họa":""}</span></div><div class="price">${escapeHtml(x.price||"Chưa có giá")}<small>${x.id.startsWith("s")?"Không phải tin xác thực":"Giá do người lưu nhập"}</small><a href="${safeUrl(x.url)}" target="_blank" rel="noopener noreferrer" style="display:block;color:#277453;font-size:11px;margin-top:10px">Mở tin gốc ↗</a>${x.id.startsWith("s")?"":`<button data-delete="${x.id}" style="border:0;background:none;color:#a45b50;font-size:10px;cursor:pointer;margin-top:6px">Xóa liên kết</button>`}</div></article>`).join(""):`<div class="empty">Chưa có liên kết phù hợp. Hãy đổi bộ lọc hoặc thêm URL tin rao.</div>`;
+ document.querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>{saved=saved.filter(x=>x.id!==b.dataset.delete);persist();render()});
+}
+function escapeHtml(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function safeUrl(s){try{const u=new URL(s);return ["http:","https:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
+function persist(){localStorage.setItem(storeKey,JSON.stringify(saved))}
+function openModal(){$("modal").classList.add("show")}
+function closeModal(){$("modal").classList.remove("show")}
+["searchBtn","q","area","type","source"].forEach(id=>$(id).addEventListener(id==="searchBtn"?"click":"input",render));
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{$("q").value=b.dataset.q;render()});
+["openAdd","addFromSide"].forEach(id=>$(id).onclick=e=>{e.preventDefault();openModal()});
+$("closeModal").onclick=closeModal;
+$("modal").onclick=e=>{if(e.target===$("modal"))closeModal()};
+$("saveLink").onclick=()=>{
+ const url=$("url").value.trim(), title=$("title").value.trim();
+ if(!url||!title){alert("Vui lòng nhập URL và tiêu đề.");return}
+ if(!safeUrl(url)||safeUrl(url)==="#"){alert("URL phải bắt đầu bằng http:// hoặc https://");return}
+ saved.unshift({id:"u"+Date.now(),url,title,area:$("newArea").value.trim(),type:$("newType").value,source:$("newSource").value,price:$("newPrice").value.trim()||"Chưa có giá",note:$("newNote").value.trim()});
+ persist();render();closeModal();
+ ["url","title","newArea","newPrice","newNote"].forEach(id=>$(id).value="");
+};
+document.querySelectorAll("[data-search]").forEach(b=>b.onclick=()=>{
+ const q=$("q").value.trim()||"bất động sản Quảng Trị";
+ const area=$("area").value;
+ const term=encodeURIComponent(q+" "+area);
+ const urls={google:"https://www.google.com/search?q="+term+" (bất động sản OR mua bán nhà đất)",facebook:"https://www.facebook.com/search/posts/?q="+term,batdongsan:"https://www.google.com/search?q=site%3Abatdongsan.com.vn+"+term,nhatot:"https://www.google.com/search?q=site%3Anhatot.com+"+term};
+ window.open(urls[b.dataset.search],"_blank","noopener,noreferrer");
+});
+render();
+</script>
+</body>
+</html>
